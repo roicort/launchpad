@@ -27,8 +27,8 @@ An Astro starter tailored for agencies and studios: MDX blog, global search, RSS
 
 ## Requirements
 - Bun
-- Astro @latest
-- Tailwdind CSS
+- Astro 7
+- Tailwind CSS
 
 ## Install & run
 
@@ -70,9 +70,9 @@ heroImage: ../../assets/blog/ship.jpg
 - Key components: header with search and toggles ([src/components/Header.astro](src/components/Header.astro)), base layout ([src/layouts/BaseLayout.astro](src/layouts/BaseLayout.astro)).
 
 ## Available scripts
-- `npm run dev`: server on `localhost:4321` (Astro default).
-- `npm run build`: outputs `dist/` ready to deploy.
-- `npm run preview`: serves the built site locally.
+- `bun run dev`: server on `localhost:4321` (Astro default).
+- `bun run build`: outputs `dist/` ready to deploy.
+- `bun run preview`: serves the built site locally.
 
 ## Deploy
 Output is static HTML. Upload `dist/` to your platform of choice (Netlify, Vercel, Cloudflare Pages, S3+CDN). Set `BASE_URL` if you publish under a subpath.
